@@ -10,6 +10,8 @@ import imutils
 import time
 import cv2
 
+import utils.transport
+import utils.session
 # construct the argument parse and parse the arguments
 ap = argparse.ArgumentParser()
 ap.add_argument("-p", "--prototxt", required=True,
